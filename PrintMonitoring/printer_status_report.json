@@ -1,0 +1,1288 @@
+[
+  {
+    "name": "FTCIPTRNCS001",
+    "ip": "172.26.118.149",
+    "polled_at": "2026-07-20T09:55:32.908496",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "Canon GPR-53 Black Toner",
+        "raw_current": 41,
+        "raw_max": 100,
+        "percent": 41.0
+      },
+      {
+        "supply": "Canon GPR-53 Cyan Toner",
+        "raw_current": 89,
+        "raw_max": 100,
+        "percent": 89.0
+      },
+      {
+        "supply": "Canon GPR-53 Magenta Toner",
+        "raw_current": 94,
+        "raw_max": 100,
+        "percent": 94.0
+      },
+      {
+        "supply": "Canon GPR-53 Yellow Toner",
+        "raw_current": 99,
+        "raw_max": 100,
+        "percent": 99.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Black Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Cyan Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Magenta Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Yellow Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      }
+    ],
+    "active_alerts": [
+      "paper is out (letter)."
+    ],
+    "page_count": 26036,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C3325 /P"
+  },
+  {
+    "name": "FTCIPTRNCS002",
+    "ip": "172.26.115.11",
+    "polled_at": "2026-07-20T09:55:55.819817",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "cyan ink HP 3JA00A",
+        "raw_current": 76,
+        "raw_max": 100,
+        "percent": 76.0
+      },
+      {
+        "supply": "magenta ink HP 3JA01A",
+        "raw_current": 57,
+        "raw_max": 100,
+        "percent": 57.0
+      },
+      {
+        "supply": "yellow ink HP 3JA02A",
+        "raw_current": 36,
+        "raw_max": 100,
+        "percent": 36.0
+      },
+      {
+        "supply": "black ink HP 3JA03A",
+        "raw_current": 24,
+        "raw_max": 100,
+        "percent": 24.0
+      }
+    ],
+    "active_alerts": [
+      "65561",
+      "65561",
+      "65561",
+      "65561"
+    ],
+    "page_count": 21998,
+    "warnings": [],
+    "snmp_version_used": "v2c",
+    "device_description": "HP ETHERNET MULTI-ENVIRONMENT"
+  },
+  {
+    "name": "GTPTRCSPP01 DownStairs CS",
+    "ip": "172.28.115.15",
+    "polled_at": "2026-07-20T09:55:57.610742",
+    "reachable": true,
+    "status": "other",
+    "supplies": [
+      {
+        "supply": "Canon GPR-53 Black Toner",
+        "raw_current": 35,
+        "raw_max": 100,
+        "percent": 35.0
+      },
+      {
+        "supply": "Canon GPR-53 Cyan Toner",
+        "raw_current": 21,
+        "raw_max": 100,
+        "percent": 21.0
+      },
+      {
+        "supply": "Canon GPR-53 Magenta Toner",
+        "raw_current": 29,
+        "raw_max": 100,
+        "percent": 29.0
+      },
+      {
+        "supply": "Canon GPR-53 Yellow Toner",
+        "raw_current": 73,
+        "raw_max": 100,
+        "percent": 73.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": 76,
+        "raw_max": 100,
+        "percent": 76.0
+      },
+      {
+        "supply": "Black Drum Unit",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Cyan Drum Unit",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Magenta Drum Unit",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Yellow Drum Unit",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Fuser Unit",
+        "raw_current": 2,
+        "raw_max": 100,
+        "percent": 2.0
+      },
+      {
+        "supply": "ADF Maintenance Kit",
+        "raw_current": 96,
+        "raw_max": 100,
+        "percent": 96.0
+      }
+    ],
+    "active_alerts": [
+      "drum needs to be replaced soon (black).",
+      "drum needs to be replaced soon (cyan).",
+      "drum needs to be replaced soon (magenta).",
+      "drum needs to be replaced soon (yellow)."
+    ],
+    "page_count": 102831,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C3830 /P"
+  },
+  {
+    "name": "GTPTRGDT002",
+    "ip": "172.28.115.30",
+    "polled_at": "2026-07-20T09:56:22.433344",
+    "reachable": true,
+    "status": "other",
+    "supplies": [],
+    "active_alerts": [],
+    "page_count": 13074,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C3830 /P"
+  },
+  {
+    "name": "GTPTRLCPP01",
+    "ip": "172.28.115.13",
+    "polled_at": "2026-07-20T09:56:53.553774",
+    "reachable": true,
+    "status": "other",
+    "supplies": [
+      {
+        "supply": "GPR-15",
+        "raw_current": 16500,
+        "raw_max": 16500,
+        "percent": 100.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": 5000,
+        "raw_max": 5000,
+        "percent": 100.0
+      }
+    ],
+    "active_alerts": [],
+    "page_count": 205235,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR3030 /P"
+  },
+  {
+    "name": "GTPTRLCPP02",
+    "ip": "172.28.115.11",
+    "polled_at": "2026-07-20T09:57:16.178508",
+    "reachable": true,
+    "status": "other",
+    "supplies": [
+      {
+        "supply": "Canon GPR-36 Black Toner",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Canon GPR-36 Cyan Toner",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Canon GPR-36 Magenta Toner",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Canon GPR-36 Yellow Toner",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      }
+    ],
+    "active_alerts": [
+      "printer stuck-at fault. (0002)",
+      "drawer 1 is open."
+    ],
+    "page_count": 96982,
+    "warnings": [
+      "All consumable supplies read exactly 0% while a hardware fault alert is active -- treat as UNVERIFIED (likely a stale/null SNMP read during the fault state) rather than confirmed empty. Check the device panel before ordering replacement cartridges."
+    ],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C2225 /P"
+  },
+  {
+    "name": "GTPTRPPPP01",
+    "ip": "172.28.115.33",
+    "polled_at": "2026-07-20T09:57:40.328057",
+    "reachable": true,
+    "status": "other",
+    "supplies": [
+      {
+        "supply": "Black Cartridge HP 414A (W2020A)",
+        "raw_current": 79,
+        "raw_max": 100,
+        "percent": 79.0
+      },
+      {
+        "supply": "Cyan Cartridge HP 414A (W2021A)",
+        "raw_current": 84,
+        "raw_max": 100,
+        "percent": 84.0
+      },
+      {
+        "supply": "Magenta Cartridge HP 414A (W2023A)",
+        "raw_current": 46,
+        "raw_max": 100,
+        "percent": 46.0
+      },
+      {
+        "supply": "Yellow Cartridge HP 414A (W2022A)",
+        "raw_current": 84,
+        "raw_max": 100,
+        "percent": 84.0
+      }
+    ],
+    "active_alerts": [
+      "Sleep mode on"
+    ],
+    "page_count": 13544,
+    "warnings": [],
+    "snmp_version_used": "v2c",
+    "device_description": "HP ETHERNET MULTI-ENVIRONMENT,ROM none,JETDIRECT,JD149,EEPROM JOL25040029,CIDATE 02/08/2022"
+  },
+  {
+    "name": "PLPTRCSPP01",
+    "ip": "172.24.115.50",
+    "polled_at": "2026-07-20T09:57:42.043078",
+    "reachable": true,
+    "status": "other",
+    "supplies": [
+      {
+        "supply": "Canon GPR-66 Black Toner",
+        "raw_current": 82,
+        "raw_max": 100,
+        "percent": 82.0
+      },
+      {
+        "supply": "Canon GPR-66 Cyan Toner",
+        "raw_current": 76,
+        "raw_max": 100,
+        "percent": 76.0
+      },
+      {
+        "supply": "Canon GPR-66 Magenta Toner",
+        "raw_current": 86,
+        "raw_max": 100,
+        "percent": 86.0
+      },
+      {
+        "supply": "Canon GPR-66 Yellow Toner",
+        "raw_current": 84,
+        "raw_max": 100,
+        "percent": 84.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": 96,
+        "raw_max": 100,
+        "percent": 96.0
+      },
+      {
+        "supply": "Black Drum Unit",
+        "raw_current": 87,
+        "raw_max": 100,
+        "percent": 87.0
+      },
+      {
+        "supply": "Cyan Drum Unit",
+        "raw_current": 90,
+        "raw_max": 100,
+        "percent": 90.0
+      },
+      {
+        "supply": "Magenta Drum Unit",
+        "raw_current": 90,
+        "raw_max": 100,
+        "percent": 90.0
+      },
+      {
+        "supply": "Yellow Drum Unit",
+        "raw_current": 90,
+        "raw_max": 100,
+        "percent": 90.0
+      },
+      {
+        "supply": "Fuser Unit",
+        "raw_current": 96,
+        "raw_max": 100,
+        "percent": 96.0
+      },
+      {
+        "supply": "ADF Maintenance Kit",
+        "raw_current": 99,
+        "raw_max": 100,
+        "percent": 99.0
+      }
+    ],
+    "active_alerts": [],
+    "page_count": 10582,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C3930 /P"
+  },
+  {
+    "name": "PLPTRCSPP02 (Lobby Area)",
+    "ip": "172.24.115.12",
+    "polled_at": "2026-07-20T09:58:11.847794",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "Black Cartridge HP W2020XC",
+        "raw_current": 77,
+        "raw_max": 100,
+        "percent": 77.0
+      },
+      {
+        "supply": "Cyan Cartridge HP W2021A",
+        "raw_current": 24,
+        "raw_max": 100,
+        "percent": 24.0
+      },
+      {
+        "supply": "Magenta Cartridge HP W2023A",
+        "raw_current": 53,
+        "raw_max": 100,
+        "percent": 53.0
+      },
+      {
+        "supply": "Yellow Cartridge HP W2022A",
+        "raw_current": 40,
+        "raw_max": 100,
+        "percent": 40.0
+      }
+    ],
+    "active_alerts": [
+      "65867"
+    ],
+    "page_count": 60802,
+    "warnings": [],
+    "snmp_version_used": "v2c",
+    "device_description": "HP ETHERNET MULTI-ENVIRONMENT"
+  },
+  {
+    "name": "PLPTRECPP01",
+    "ip": "172.24.115.24",
+    "polled_at": "2026-07-20T09:58:13.854306",
+    "reachable": true,
+    "status": "other",
+    "supplies": [
+      {
+        "supply": "Black Cartridge HP CE255A",
+        "raw_current": 2,
+        "raw_max": 100,
+        "percent": 2.0
+      }
+    ],
+    "active_alerts": [
+      "TRAY EMPTY"
+    ],
+    "page_count": 17017,
+    "warnings": [],
+    "snmp_version_used": "v2c",
+    "device_description": "HP ETHERNET MULTI-ENVIRONMENT,SN:CNB7FBC59Q,FN:Y200QGJ,SVCID:24217,PID:FTCIPTRPLS"
+  },
+  {
+    "name": "PLPTREXPP02",
+    "ip": "172.24.115.35",
+    "polled_at": "2026-07-20T09:58:14.839353",
+    "reachable": false,
+    "status": null,
+    "supplies": [],
+    "active_alerts": [],
+    "page_count": null,
+    "warnings": [
+      "Device did not respond to SNMP under v2c or v1 -- unreachable, wrong community string, SNMP disabled on this device, or blocked at the network layer (check both before assuming the device is down)."
+    ],
+    "snmp_version_used": null
+  },
+  {
+    "name": "PLPTREXPP03 (Moniques Printer)",
+    "ip": "172.24.115.30",
+    "polled_at": "2026-07-20T09:58:28.163351",
+    "reachable": false,
+    "status": null,
+    "supplies": [],
+    "active_alerts": [],
+    "page_count": null,
+    "warnings": [
+      "Device did not respond to SNMP under v2c or v1 -- unreachable, wrong community string, SNMP disabled on this device, or blocked at the network layer (check both before assuming the device is down)."
+    ],
+    "snmp_version_used": null
+  },
+  {
+    "name": "PLPTREXPP05",
+    "ip": "172.24.115.40",
+    "polled_at": "2026-07-20T09:58:41.564769",
+    "reachable": true,
+    "status": "other",
+    "supplies": [
+      {
+        "supply": "Canon GPR-53 Black Toner",
+        "raw_current": 100,
+        "raw_max": 100,
+        "percent": 100.0
+      },
+      {
+        "supply": "Canon GPR-53 Cyan Toner",
+        "raw_current": 13,
+        "raw_max": 100,
+        "percent": 13.0
+      },
+      {
+        "supply": "Canon GPR-53 Magenta Toner",
+        "raw_current": 68,
+        "raw_max": 100,
+        "percent": 68.0
+      },
+      {
+        "supply": "Canon GPR-53 Yellow Toner",
+        "raw_current": 100,
+        "raw_max": 100,
+        "percent": 100.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": 26,
+        "raw_max": 100,
+        "percent": 26.0
+      },
+      {
+        "supply": "Black Drum Unit",
+        "raw_current": 57,
+        "raw_max": 100,
+        "percent": 57.0
+      },
+      {
+        "supply": "Cyan Drum Unit",
+        "raw_current": 65,
+        "raw_max": 100,
+        "percent": 65.0
+      },
+      {
+        "supply": "Magenta Drum Unit",
+        "raw_current": 64,
+        "raw_max": 100,
+        "percent": 64.0
+      },
+      {
+        "supply": "Yellow Drum Unit",
+        "raw_current": 65,
+        "raw_max": 100,
+        "percent": 65.0
+      },
+      {
+        "supply": "Fuser Unit",
+        "raw_current": 84,
+        "raw_max": 100,
+        "percent": 84.0
+      },
+      {
+        "supply": "ADF Maintenance Kit",
+        "raw_current": 99,
+        "raw_max": 100,
+        "percent": 99.0
+      }
+    ],
+    "active_alerts": [
+      "toner is low (cyan)."
+    ],
+    "page_count": 39048,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C3830 /P"
+  },
+  {
+    "name": "PLPTREXPP06",
+    "ip": "172.24.115.103",
+    "polled_at": "2026-07-20T09:59:05.648728",
+    "reachable": true,
+    "status": "other",
+    "supplies": [
+      {
+        "supply": "Canon GPR-55 Black Toner",
+        "raw_current": 92,
+        "raw_max": 100,
+        "percent": 92.0
+      },
+      {
+        "supply": "Canon GPR-55 Cyan Toner",
+        "raw_current": 62,
+        "raw_max": 100,
+        "percent": 62.0
+      },
+      {
+        "supply": "Canon GPR-55 Magenta Toner",
+        "raw_current": 78,
+        "raw_max": 100,
+        "percent": 78.0
+      },
+      {
+        "supply": "Canon GPR-55 Yellow Toner",
+        "raw_current": 79,
+        "raw_max": 100,
+        "percent": 79.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Black Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Cyan Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Magenta Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Yellow Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      }
+    ],
+    "active_alerts": [
+      "fixing unit needs to be checked.",
+      "paper is out (a4)."
+    ],
+    "page_count": 156144,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C5535 /P"
+  },
+  {
+    "name": "PLPTRFNPP01",
+    "ip": "172.24.115.18",
+    "polled_at": "2026-07-20T09:59:29.196575",
+    "reachable": false,
+    "status": null,
+    "supplies": [],
+    "active_alerts": [],
+    "page_count": null,
+    "warnings": [
+      "Device did not respond to SNMP under v2c or v1 -- unreachable, wrong community string, SNMP disabled on this device, or blocked at the network layer (check both before assuming the device is down)."
+    ],
+    "snmp_version_used": null
+  },
+  {
+    "name": "PLPTRFNPP02",
+    "ip": "172.24.115.17",
+    "polled_at": "2026-07-20T09:59:42.601505",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "Black Cartridge HP CE255X",
+        "raw_current": 62,
+        "raw_max": 100,
+        "percent": 62.0
+      }
+    ],
+    "active_alerts": [
+      "Sleep mode on"
+    ],
+    "page_count": 165748,
+    "warnings": [],
+    "snmp_version_used": "v2c",
+    "device_description": "HP ETHERNET MULTI-ENVIRONMENT,ROM none,JETDIRECT,JD148,EEPROM V.43.10,CIDATE 01/12/2012"
+  },
+  {
+    "name": "PLPTRHRPP01",
+    "ip": "172.24.115.22",
+    "polled_at": "2026-07-20T09:59:43.627276",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "Canon GPR-53 Black Toner",
+        "raw_current": 54,
+        "raw_max": 100,
+        "percent": 54.0
+      },
+      {
+        "supply": "Canon GPR-53 Cyan Toner",
+        "raw_current": 37,
+        "raw_max": 100,
+        "percent": 37.0
+      },
+      {
+        "supply": "Canon GPR-53 Magenta Toner",
+        "raw_current": 90,
+        "raw_max": 100,
+        "percent": 90.0
+      },
+      {
+        "supply": "Canon GPR-53 Yellow Toner",
+        "raw_current": 37,
+        "raw_max": 100,
+        "percent": 37.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Black Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Cyan Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Magenta Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Yellow Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      }
+    ],
+    "active_alerts": [],
+    "page_count": 139162,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C3325 /P"
+  },
+  {
+    "name": "PLPTRHRPP02",
+    "ip": "172.24.115.21",
+    "polled_at": "2026-07-20T10:00:06.734683",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "Black Cartridge HP CF258A",
+        "raw_current": 6,
+        "raw_max": 100,
+        "percent": 6.0
+      }
+    ],
+    "active_alerts": [
+      "65867"
+    ],
+    "page_count": 10416,
+    "warnings": [],
+    "snmp_version_used": "v2c",
+    "device_description": "HP ETHERNET MULTI-ENVIRONMENT"
+  },
+  {
+    "name": "PLPTRITPP01",
+    "ip": "172.24.115.14",
+    "polled_at": "2026-07-20T10:00:07.812332",
+    "reachable": true,
+    "status": "other",
+    "supplies": [],
+    "active_alerts": [
+      "drum needs to be replaced soon (cyan).",
+      "drum needs to be replaced soon (magenta).",
+      "drum needs to be replaced soon (yellow).",
+      "toner is low (black)."
+    ],
+    "page_count": 158735,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C3835 /P"
+  },
+  {
+    "name": "PLPTRLCPP01",
+    "ip": "172.24.115.102",
+    "polled_at": "2026-07-20T10:00:46.384908",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "cyan ink HP 3JA00A",
+        "raw_current": 56,
+        "raw_max": 100,
+        "percent": 56.0
+      },
+      {
+        "supply": "magenta ink HP 3JA01A",
+        "raw_current": 15,
+        "raw_max": 100,
+        "percent": 15.0
+      },
+      {
+        "supply": "yellow ink HP 3JA02A",
+        "raw_current": 85,
+        "raw_max": 100,
+        "percent": 85.0
+      },
+      {
+        "supply": "black ink HP 3JA03A",
+        "raw_current": 20,
+        "raw_max": 100,
+        "percent": 20.0
+      }
+    ],
+    "active_alerts": [
+      "65561",
+      "65561",
+      "65561",
+      "65561"
+    ],
+    "page_count": 23191,
+    "warnings": [],
+    "snmp_version_used": "v2c",
+    "device_description": "HP ETHERNET MULTI-ENVIRONMENT"
+  },
+  {
+    "name": "PLPTRLCPP02",
+    "ip": "172.24.115.23",
+    "polled_at": "2026-07-20T10:00:48.685857",
+    "reachable": false,
+    "status": null,
+    "supplies": [],
+    "active_alerts": [],
+    "page_count": null,
+    "warnings": [
+      "Device did not respond to SNMP under v2c or v1 -- unreachable, wrong community string, SNMP disabled on this device, or blocked at the network layer (check both before assuming the device is down)."
+    ],
+    "snmp_version_used": null
+  },
+  {
+    "name": "PLPTRMEPP01",
+    "ip": "172.24.115.60",
+    "polled_at": "2026-07-20T10:01:01.773280",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "Black Cartridge HP W2020XC",
+        "raw_current": 75,
+        "raw_max": 100,
+        "percent": 75.0
+      },
+      {
+        "supply": "Cyan Cartridge HP W2021A",
+        "raw_current": 40,
+        "raw_max": 100,
+        "percent": 40.0
+      },
+      {
+        "supply": "Magenta Cartridge HP W2023A",
+        "raw_current": 61,
+        "raw_max": 100,
+        "percent": 61.0
+      },
+      {
+        "supply": "Yellow Cartridge HP W2022A",
+        "raw_current": 47,
+        "raw_max": 100,
+        "percent": 47.0
+      }
+    ],
+    "active_alerts": [
+      "65867"
+    ],
+    "page_count": 61169,
+    "warnings": [],
+    "snmp_version_used": "v2c",
+    "device_description": "HP ETHERNET MULTI-ENVIRONMENT"
+  },
+  {
+    "name": "PLPTRMMPP01",
+    "ip": "172.24.115.20",
+    "polled_at": "2026-07-20T10:01:03.808760",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "Canon GPR-53 Black Toner",
+        "raw_current": 1,
+        "raw_max": 100,
+        "percent": 1.0
+      },
+      {
+        "supply": "Canon GPR-53 Cyan Toner",
+        "raw_current": 62,
+        "raw_max": 100,
+        "percent": 62.0
+      },
+      {
+        "supply": "Canon GPR-53 Magenta Toner",
+        "raw_current": 85,
+        "raw_max": 100,
+        "percent": 85.0
+      },
+      {
+        "supply": "Canon GPR-53 Yellow Toner",
+        "raw_current": 29,
+        "raw_max": 100,
+        "percent": 29.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": 20,
+        "raw_max": 100,
+        "percent": 20.0
+      },
+      {
+        "supply": "Black Drum Unit",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Cyan Drum Unit",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Magenta Drum Unit",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Yellow Drum Unit",
+        "raw_current": 0,
+        "raw_max": 100,
+        "percent": 0.0
+      },
+      {
+        "supply": "Fuser Unit",
+        "raw_current": 44,
+        "raw_max": 100,
+        "percent": 44.0
+      },
+      {
+        "supply": "ADF Maintenance Kit",
+        "raw_current": 87,
+        "raw_max": 100,
+        "percent": 87.0
+      }
+    ],
+    "active_alerts": [
+      "drum needs to be replaced soon (black).",
+      "drum needs to be replaced soon (cyan).",
+      "drum needs to be replaced soon (magenta).",
+      "drum needs to be replaced soon (yellow).",
+      "toner is low (black)."
+    ],
+    "page_count": 100948,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C3835 /P"
+  },
+  {
+    "name": "PLPTRMRPP01",
+    "ip": "172.24.115.33",
+    "polled_at": "2026-07-20T10:01:27.241552",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "Black Cartridge HP CE505A",
+        "raw_current": 507,
+        "raw_max": 940,
+        "percent": 53.9
+      }
+    ],
+    "active_alerts": [],
+    "page_count": 22826,
+    "warnings": [],
+    "snmp_version_used": "v2c",
+    "device_description": "HP ETHERNET MULTI-ENVIRONMENT,ROM none,JETDIRECT,JD137,EEPROM V.37.12,CIDATE 02/07/2010"
+  },
+  {
+    "name": "PLPTRMRPP02",
+    "ip": "172.24.115.26",
+    "polled_at": "2026-07-20T10:01:28.449829",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "Canon GPR-36 Black Toner",
+        "raw_current": 33,
+        "raw_max": 100,
+        "percent": 33.0
+      },
+      {
+        "supply": "Canon GPR-36 Cyan Toner",
+        "raw_current": 31,
+        "raw_max": 100,
+        "percent": 31.0
+      },
+      {
+        "supply": "Canon GPR-36 Magenta Toner",
+        "raw_current": 57,
+        "raw_max": 100,
+        "percent": 57.0
+      },
+      {
+        "supply": "Canon GPR-36 Yellow Toner",
+        "raw_current": 40,
+        "raw_max": 100,
+        "percent": 40.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      }
+    ],
+    "active_alerts": [],
+    "page_count": 70331,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C2225 /P"
+  },
+  {
+    "name": "PLPTROPPP01",
+    "ip": "172.24.115.100",
+    "polled_at": "2026-07-20T10:01:50.198736",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "Canon GPR-53 Black Toner",
+        "raw_current": 21,
+        "raw_max": 100,
+        "percent": 21.0
+      },
+      {
+        "supply": "Canon GPR-53 Cyan Toner",
+        "raw_current": 46,
+        "raw_max": 100,
+        "percent": 46.0
+      },
+      {
+        "supply": "Canon GPR-53 Magenta Toner",
+        "raw_current": 70,
+        "raw_max": 100,
+        "percent": 70.0
+      },
+      {
+        "supply": "Canon GPR-53 Yellow Toner",
+        "raw_current": 74,
+        "raw_max": 100,
+        "percent": 74.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Black Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Cyan Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Magenta Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      },
+      {
+        "supply": "Yellow Drum Unit",
+        "raw_current": -2,
+        "raw_max": -2,
+        "percent": "unknown (device does not report this supply granularly)"
+      }
+    ],
+    "active_alerts": [],
+    "page_count": 105413,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C3325 /P"
+  },
+  {
+    "name": "PLPTRSSPP01",
+    "ip": "172.24.115.44",
+    "polled_at": "2026-07-20T10:02:12.912087",
+    "reachable": true,
+    "status": "idle",
+    "supplies": [
+      {
+        "supply": "cyan ink HP 3JA00A",
+        "raw_current": 74,
+        "raw_max": 100,
+        "percent": 74.0
+      },
+      {
+        "supply": "magenta ink HP 3JA01A",
+        "raw_current": 79,
+        "raw_max": 100,
+        "percent": 79.0
+      },
+      {
+        "supply": "yellow ink HP 3JA02A",
+        "raw_current": 78,
+        "raw_max": 100,
+        "percent": 78.0
+      },
+      {
+        "supply": "black ink HP 3JA03A",
+        "raw_current": 96,
+        "raw_max": 100,
+        "percent": 96.0
+      }
+    ],
+    "active_alerts": [
+      "65561",
+      "65561",
+      "65561",
+      "65561"
+    ],
+    "page_count": 1262,
+    "warnings": [],
+    "snmp_version_used": "v2c",
+    "device_description": "HP ETHERNET MULTI-ENVIRONMENT"
+  },
+  {
+    "name": "PLPTRTDPP01",
+    "ip": "172.24.115.16",
+    "polled_at": "2026-07-20T10:02:15.290003",
+    "reachable": false,
+    "status": null,
+    "supplies": [],
+    "active_alerts": [],
+    "page_count": null,
+    "warnings": [
+      "Device did not respond to SNMP under v2c or v1 -- unreachable, wrong community string, SNMP disabled on this device, or blocked at the network layer (check both before assuming the device is down)."
+    ],
+    "snmp_version_used": null
+  },
+  {
+    "name": "PLPTRVCPP01",
+    "ip": "172.24.115.31",
+    "polled_at": "2026-07-20T10:02:28.534251",
+    "reachable": false,
+    "status": null,
+    "supplies": [],
+    "active_alerts": [],
+    "page_count": null,
+    "warnings": [
+      "Device did not respond to SNMP under v2c or v1 -- unreachable, wrong community string, SNMP disabled on this device, or blocked at the network layer (check both before assuming the device is down)."
+    ],
+    "snmp_version_used": null
+  },
+  {
+    "name": "President's Office Printer",
+    "ip": "172.24.115.13",
+    "polled_at": "2026-07-20T10:02:41.794265",
+    "reachable": true,
+    "status": "other",
+    "supplies": [],
+    "active_alerts": [],
+    "page_count": 103,
+    "warnings": [],
+    "snmp_version_used": "v2c",
+    "device_description": "HP ETHERNET MULTI-ENVIRONMENT"
+  },
+  {
+    "name": "PTRPLS038 T&DPlotter",
+    "ip": "172.24.115.38",
+    "polled_at": "2026-07-20T10:03:11.315072",
+    "reachable": false,
+    "status": null,
+    "supplies": [],
+    "active_alerts": [],
+    "page_count": null,
+    "warnings": [
+      "Device did not respond to SNMP under v2c or v1 -- unreachable, wrong community string, SNMP disabled on this device, or blocked at the network layer (check both before assuming the device is down)."
+    ],
+    "snmp_version_used": null
+  },
+  {
+    "name": "SCPTRCSPP01",
+    "ip": "172.27.115.21",
+    "polled_at": "2026-07-20T10:03:24.565838",
+    "reachable": true,
+    "status": "other",
+    "supplies": [
+      {
+        "supply": "Canon GPR-66 Black Toner",
+        "raw_current": 83,
+        "raw_max": 100,
+        "percent": 83.0
+      },
+      {
+        "supply": "Canon GPR-66 Cyan Toner",
+        "raw_current": 85,
+        "raw_max": 100,
+        "percent": 85.0
+      },
+      {
+        "supply": "Canon GPR-66 Magenta Toner",
+        "raw_current": 89,
+        "raw_max": 100,
+        "percent": 89.0
+      },
+      {
+        "supply": "Canon GPR-66 Yellow Toner",
+        "raw_current": 86,
+        "raw_max": 100,
+        "percent": 86.0
+      },
+      {
+        "supply": "Waste Toner",
+        "raw_current": 95,
+        "raw_max": 100,
+        "percent": 95.0
+      },
+      {
+        "supply": "Black Drum Unit",
+        "raw_current": 78,
+        "raw_max": 100,
+        "percent": 78.0
+      },
+      {
+        "supply": "Cyan Drum Unit",
+        "raw_current": 82,
+        "raw_max": 100,
+        "percent": 82.0
+      },
+      {
+        "supply": "Magenta Drum Unit",
+        "raw_current": 82,
+        "raw_max": 100,
+        "percent": 82.0
+      },
+      {
+        "supply": "Yellow Drum Unit",
+        "raw_current": 82,
+        "raw_max": 100,
+        "percent": 82.0
+      },
+      {
+        "supply": "Fuser Unit",
+        "raw_current": 90,
+        "raw_max": 100,
+        "percent": 90.0
+      },
+      {
+        "supply": "ADF Maintenance Kit",
+        "raw_current": 99,
+        "raw_max": 100,
+        "percent": 99.0
+      }
+    ],
+    "active_alerts": [],
+    "page_count": 14038,
+    "warnings": [],
+    "snmp_version_used": "v1",
+    "device_description": "Canon iR-ADV C3930 /P"
+  }
+]

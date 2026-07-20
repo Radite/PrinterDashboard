@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Printer Fleet — Status</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #12161D;
+    --surface: #1A2029;
+    --surface-raised: #212836;
+    --border: #2B3342;
+    --border-soft: #232A38;
+    --text: #E7EAEE;
+    --text-dim: #8A93A3;
+    --text-faint: #5A6377;
+
+    --critical: #E8543F;
+    --critical-bg: #2A1815;
+    --warn: #E0B23F;
+    --warn-bg: #2A2415;
+    --good: #43B87E;
+    --good-bg: #16241C;
+    --neutral: #4C8CE8;
+    --neutral-bg: #15202E;
+
+    --cyan: #29B6C8;
+    --magenta: #D6489E;
+    --yellow: #D6C22C;
+    --black-toner: #B8BFCC;
+
+    --mono: 'IBM Plex Mono', ui-monospace, monospace;
+    --sans: 'IBM Plex Sans', system-ui, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .title-block h1 {
+    font-family: var(--mono);
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 0 0 4px;
+  }
+
+  .title-block .sub {
+    font-size: 13px;
+    color: var(--text-dim);
+    font-family: var(--mono);
+  }
+
+  .polled-at {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--text-faint);
+    text-align: right;
+  }
+
+  /* Summary strip */
+  .summary {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 40px;
+  }
+
+  .summary-cell {
+    background: var(--surface);
+    padding: 18px 20px;
+  }
+
+  .summary-cell .num {
+    font-family: var(--mono);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .summary-cell .label {
+    font-size: 12px;
+    color: var(--text-dim);
+    margin-top: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .summary-cell.critical .num { color: var(--critical); }
+  .summary-cell.warn .num { color: var(--warn); }
+  .summary-cell.good .num { color: var(--good); }
+  .summary-cell.neutral .num { color: var(--text-dim); }
+
+  /* Data quality banner */
+  .dq-banner {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: var(--warn-bg);
+    border: 1px solid #3A3220;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 32px;
+    font-size: 13px;
+  }
+  .dq-banner .icon {
+    color: var(--warn);
+    font-family: var(--mono);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .dq-banner .body strong { color: var(--warn); }
+  .dq-banner .body { color: var(--text-dim); }
+
+  section.group {
+    margin-bottom: 44px;
+  }
+
+  .group-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .group-header .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+  }
+  .group-header.critical .dot { background: var(--critical); }
+  .group-header.warn .dot { background: var(--warn); }
+  .group-header.unreachable .dot { background: var(--text-faint); }
+  .group-header.good .dot { background: var(--good); }
+
+  .group-header h2 {
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 0;
+    color: var(--text-dim);
+  }
+  .group-header .count {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--text-faint);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 12px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 8px;
+    padding: 16px 18px;
+    position: relative;
+  }
+
+  .card.unreachable {
+    border-style: dashed;
+    background: transparent;
+    opacity: 0.75;
+  }
+
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    gap: 8px;
+  }
+
+  .card-name {
+    font-weight: 600;
+    font-size: 14.5px;
+    line-height: 1.3;
+  }
+
+  .card-ip {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text-faint);
+    margin-top: 2px;
+  }
+
+  .badge {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 4px;
+    white-space: nowrap;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .badge.v1 { background: var(--neutral-bg); color: var(--neutral); }
+  .badge.v2c { background: #1A2E24; color: var(--good); }
+  .badge.dup { background: var(--critical-bg); color: var(--critical); }
+
+  .card-desc {
+    font-size: 11.5px;
+    color: var(--text-faint);
+    font-family: var(--mono);
+    margin-bottom: 12px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .alerts {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+
+  .alert-line {
+    font-size: 12.5px;
+    padding: 5px 9px;
+    border-radius: 5px;
+    display: flex;
+    gap: 6px;
+    align-items: baseline;
+  }
+  .alert-line.readable {
+    background: var(--critical-bg);
+    color: #F0A99B;
+  }
+  .alert-line.coded {
+    background: var(--surface-raised);
+    color: var(--text-dim);
+  }
+  .alert-line .code-tag {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--text-faint);
+    flex-shrink: 0;
+  }
+  .alert-line.info {
+    background: var(--surface-raised);
+    color: var(--text-faint);
+    font-style: italic;
+  }
+
+  .supplies {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .supply-row {
+    display: grid;
+    grid-template-columns: 1fr 34px;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .supply-name {
+    font-size: 11px;
+    color: var(--text-dim);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .supply-pct {
+    font-family: var(--mono);
+    font-size: 11px;
+    text-align: right;
+    color: var(--text-dim);
+  }
+
+  .bar-track {
+    grid-column: 1 / -1;
+    height: 4px;
+    background: var(--border-soft);
+    border-radius: 2px;
+    overflow: hidden;
+    margin-top: -4px;
+  }
+
+  .bar-fill {
+    height: 100%;
+    border-radius: 2px;
+  }
+
+  .unavail-note {
+    font-size: 10.5px;
+    color: var(--text-faint);
+    font-style: italic;
+    grid-column: 1 / -1;
+  }
+
+  .unreachable-body {
+    font-size: 12px;
+    color: var(--text-faint);
+    line-height: 1.5;
+  }
+
+  .empty-good {
+    font-size: 12px;
+    color: var(--text-faint);
+    padding: 8px 0;
+  }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-faint);
+    font-family: var(--mono);
+  }
+
+  @media (max-width: 700px) {
+    .summary { grid-template-columns: repeat(2, 1fr); }
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="title-block">
+      <h1>Printer Fleet — Status</h1>
+      <div class="sub" id="fleet-sub"></div>
+    </div>
+    <div class="polled-at" id="polled-at"></div>
+  </header>
+
+  <div class="summary" id="summary"></div>
+
+  <div id="dq-banners"></div>
+
+  <section class="group" id="group-critical"></section>
+  <section class="group" id="group-warn"></section>
+  <section class="group" id="group-unreachable"></section>
+  <section class="group" id="group-good"></section>
+
+  <footer id="footer"></footer>
+
+</div>
+
+<script>
+// ---------------------------------------------------------------------
+// DATA: this is the snapshot from the most recent poll. To refresh,
+// replace REPORT_DATA below with the contents of printer_status_report.json.
+// (See note in footer for a way to automate this.)
+// ---------------------------------------------------------------------
+const REPORT_DATA = __REPORT_DATA__;
+
+// Known duplicate-IP pairs -- flagged manually since the source inventory
+// hasn't been corrected yet (see conversation: PLPTREXPP04 and PLPTRSSPP01
+// both point at 172.24.115.44 and returned identical data).
+function findDuplicateIPs(data) {
+  const byIp = {};
+  data.forEach(p => {
+    if (!byIp[p.ip]) byIp[p.ip] = [];
+    byIp[p.ip].push(p.name);
+  });
+  return Object.entries(byIp).filter(([ip, names]) => names.length > 1);
+}
+
+// HP alert codes above 32767 are vendor-specific and NOT translated by
+// prtAlertDescription on these devices -- they come back as bare numbers.
+// We don't guess at what they mean; we just visually distinguish them
+// from alerts that came back as real text.
+function classifyAlert(text) {
+  const trimmed = text.trim();
+  const isBareCode = /^\d+$/.test(trimmed);
+  const isInfoOnly = /sleep mode/i.test(trimmed);
+  return { text: trimmed, isBareCode, isInfoOnly };
+}
+
+function supplyColor(name) {
+  const n = name.toLowerCase();
+  if (n.includes('cyan')) return 'var(--cyan)';
+  if (n.includes('magenta') || n.includes('magneta')) return 'var(--magenta)';
+  if (n.includes('yellow')) return 'var(--yellow)';
+  if (n.includes('black')) return 'var(--black-toner)';
+  if (n.includes('waste')) return 'var(--text-faint)';
+  if (n.includes('drum')) return 'var(--neutral)';
+  if (n.includes('fuser') || n.includes('maintenance')) return 'var(--warn)';
+  return 'var(--text-dim)';
+}
+
+function classify(printer) {
+  if (!printer.reachable) return 'unreachable';
+
+  const alerts = (printer.active_alerts || []).map(classifyAlert)
+    .filter(a => !a.isInfoOnly);
+  const lowSupplies = (printer.supplies || []).filter(
+    s => typeof s.percent === 'number' && s.percent < 15
+  );
+
+  const hasReadableCritical = alerts.some(a => !a.isBareCode);
+  const hasLowSupply = lowSupplies.length > 0;
+
+  if (hasReadableCritical || hasLowSupply) return 'critical';
+  if (alerts.length > 0) return 'warn'; // only coded/unlabeled alerts present
+  return 'good';
+}
+
+function renderSupplyBar(supply) {
+  if (typeof supply.percent !== 'number') {
+    return `
+      <div class="supply-row">
+        <span class="supply-name">${supply.supply}</span>
+        <span class="supply-pct">—</span>
+      </div>
+      <div class="unavail-note">${supply.percent == null ? "not reported this poll" : supply.percent}</div>
+    `;
+  }
+  const color = supplyColor(supply.supply);
+  const isLow = supply.percent < 15;
+  return `
+    <div class="supply-row">
+      <span class="supply-name">${supply.supply}</span>
+      <span class="supply-pct" style="${isLow ? 'color: var(--critical); font-weight:600' : ''}">${supply.percent}%</span>
+    </div>
+    <div class="bar-track">
+      <div class="bar-fill" style="width:${supply.percent}%; background:${isLow ? 'var(--critical)' : color}"></div>
+    </div>
+  `;
+}
+
+function renderAlert(rawText, duplicateFlag) {
+  const a = classifyAlert(rawText);
+  if (a.isInfoOnly) {
+    return `<div class="alert-line info">${a.text}</div>`;
+  }
+  if (a.isBareCode) {
+    return `<div class="alert-line coded"><span class="code-tag">CODE</span> ${a.text} <span style="color:var(--text-faint); font-size:10px; margin-left:auto;">(vendor-specific, undocumented)</span></div>`;
+  }
+  return `<div class="alert-line readable">${a.text}</div>`;
+}
+
+function renderCard(printer, duplicateIPs) {
+  const isDup = duplicateIPs.some(([ip]) => ip === printer.ip);
+
+  if (!printer.reachable) {
+    return `
+      <div class="card unreachable">
+        <div class="card-head">
+          <div>
+            <div class="card-name">${printer.name}</div>
+            <div class="card-ip">${printer.ip}</div>
+          </div>
+        </div>
+        <div class="unreachable-body">${(printer.warnings || []).join(' ')}</div>
+      </div>
+    `;
+  }
+
+  const alerts = (printer.active_alerts || []);
+  const supplies = (printer.supplies || []);
+
+  return `
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <div class="card-name">${printer.name}</div>
+          <div class="card-ip">${printer.ip}${printer.page_count != null ? ' · ' + printer.page_count.toLocaleString() + ' pages' : ''}</div>
+        </div>
+        <div style="display:flex; gap:6px;">
+          ${isDup ? '<span class="badge dup">dup IP</span>' : ''}
+          <span class="badge ${printer.snmp_version_used}">${printer.snmp_version_used}</span>
+        </div>
+      </div>
+      <div class="card-desc">${printer.device_description || ''}</div>
+      ${alerts.length ? `<div class="alerts">${alerts.map(a => renderAlert(a)).join('')}</div>` : ''}
+      ${supplies.length ? `<div class="supplies">${supplies.map(renderSupplyBar).join('')}</div>` : ''}
+    </div>
+  `;
+}
+
+function render() {
+  const data = REPORT_DATA;
+  const duplicateIPs = findDuplicateIPs(data);
+
+  const groups = { critical: [], warn: [], unreachable: [], good: [] };
+  data.forEach(p => groups[classify(p)].push(p));
+
+  // Summary strip
+  const totalAlertsReadable = data.reduce((sum, p) =>
+    sum + (p.active_alerts || []).filter(a => !classifyAlert(a).isBareCode && !classifyAlert(a).isInfoOnly).length, 0);
+
+  document.getElementById('summary').innerHTML = `
+    <div class="summary-cell neutral">
+      <div class="num">${data.length}</div>
+      <div class="label">Total Devices</div>
+    </div>
+    <div class="summary-cell critical">
+      <div class="num">${groups.critical.length}</div>
+      <div class="label">Needs Attention</div>
+    </div>
+    <div class="summary-cell warn">
+      <div class="num">${groups.warn.length}</div>
+      <div class="label">Coded Alert Only</div>
+    </div>
+    <div class="summary-cell neutral">
+      <div class="num">${groups.unreachable.length}</div>
+      <div class="label">Not Responding</div>
+    </div>
+    <div class="summary-cell good">
+      <div class="num">${groups.good.length}</div>
+      <div class="label">Healthy</div>
+    </div>
+  `;
+
+  // Data quality banners
+  let banners = '';
+  if (duplicateIPs.length) {
+    duplicateIPs.forEach(([ip, names]) => {
+      banners += `
+        <div class="dq-banner">
+          <span class="icon">⚠</span>
+          <span class="body"><strong>Duplicate IP:</strong> ${names.join(' and ')} are both configured at ${ip} and are returning identical data — this is one physical device listed twice. Confirm which name is correct in the source inventory before relying on device counts.</span>
+        </div>
+      `;
+    });
+  }
+  document.getElementById('dq-banners').innerHTML = banners;
+
+  // Groups
+  const groupMeta = [
+    { key: 'critical', title: 'Needs Attention', cls: 'critical' },
+    { key: 'warn', title: 'Coded Alert — Vendor Code Not Translated', cls: 'warn' },
+    { key: 'unreachable', title: 'Not Responding', cls: 'unreachable' },
+    { key: 'good', title: 'Healthy', cls: 'good' },
+  ];
+
+  groupMeta.forEach(({ key, title, cls }) => {
+    const items = groups[key];
+    const el = document.getElementById(`group-${key}`);
+    if (!items.length) { el.innerHTML = ''; return; }
+    el.innerHTML = `
+      <div class="group-header ${cls}">
+        <span class="dot"></span>
+        <h2>${title}</h2>
+        <span class="count">${items.length}</span>
+      </div>
+      <div class="grid">
+        ${items.map(p => renderCard(p, duplicateIPs)).join('')}
+      </div>
+    `;
+  });
+
+  // Header meta
+  const reachableCount = data.filter(p => p.reachable).length;
+  document.getElementById('fleet-sub').textContent =
+    `${reachableCount} / ${data.length} devices reachable via SNMP`;
+
+  const latestPoll = data.map(p => p.polled_at).filter(Boolean).sort().pop();
+  if (latestPoll) {
+    const d = new Date(latestPoll);
+    document.getElementById('polled-at').textContent =
+      'Last polled ' + d.toLocaleString();
+  }
+
+  document.getElementById('footer').innerHTML =
+    'Data from printer_fleet_monitor.py · SNMP v2c/v1 auto-fallback · ' +
+    'Numeric alert codes above 32767 are vendor-specific (undocumented for HP) — shown as-is, not decoded.';
+}
+
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+[
+    {
+        "name":  "FTCIPTRNCS001",
+        "ip":  "172.26.118.149",
+        "community":  "public"
+    },
+    {
+        "name":  "FTCIPTRNCS002",
+        "ip":  "172.26.115.11",
+        "community":  "public"
+    },
+    {
+        "name":  "GTPTRCSPP01 DownStairs CS",
+        "ip":  "172.28.115.15",
+        "community":  "public"
+    },
+    {
+        "name":  "GTPTRGDT002",
+        "ip":  "172.28.115.30",
+        "community":  "public"
+    },
+    {
+        "name":  "GTPTRLCPP01",
+        "ip":  "172.28.115.13",
+        "community":  "public"
+    },
+    {
+        "name":  "GTPTRLCPP02",
+        "ip":  "172.28.115.11",
+        "community":  "public"
+    },
+    {
+        "name":  "GTPTRPPPP01",
+        "ip":  "172.28.115.33",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRCSPP01",
+        "ip":  "172.24.115.50",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRCSPP02 (Lobby Area)",
+        "ip":  "172.24.115.12",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRECPP01",
+        "ip":  "172.24.115.24",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTREXPP02",
+        "ip":  "172.24.115.35",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTREXPP03 (Moniques Printer)",
+        "ip":  "172.24.115.30",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTREXPP05",
+        "ip":  "172.24.115.40",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTREXPP06",
+        "ip":  "172.24.115.103",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRFNPP01",
+        "ip":  "172.24.115.18",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRFNPP02",
+        "ip":  "172.24.115.17",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRHRPP01",
+        "ip":  "172.24.115.22",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRHRPP02",
+        "ip":  "172.24.115.21",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRITPP01",
+        "ip":  "172.24.115.14",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRLCPP01",
+        "ip":  "172.24.115.102",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRLCPP02",
+        "ip":  "172.24.115.23",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRMEPP01",
+        "ip":  "172.24.115.60",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRMMPP01",
+        "ip":  "172.24.115.20",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRMRPP01",
+        "ip":  "172.24.115.33",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRMRPP02",
+        "ip":  "172.24.115.26",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTROPPP01",
+        "ip":  "172.24.115.100",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRSSPP01",
+        "ip":  "172.24.115.44",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRTDPP01",
+        "ip":  "172.24.115.16",
+        "community":  "public"
+    },
+    {
+        "name":  "PLPTRVCPP01",
+        "ip":  "172.24.115.31",
+        "community":  "public"
+    },
+    {
+        "name":  "President\u0027s Office Printer",
+        "ip":  "172.24.115.13",
+        "community":  "public"
+    },
+    {
+        "name":  "PTRPLS038 T\u0026DPlotter",
+        "ip":  "172.24.115.38",
+        "community":  "public"
+    },
+    {
+        "name":  "SCPTRCSPP01",
+        "ip":  "172.27.115.21",
+        "community":  "public"
+    }
+]
